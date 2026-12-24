@@ -24,6 +24,30 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/negocio-no-
 
 Kit público de INEMA, pequeño, en Python 3 y solo con la biblioteca estándar: sin pip ni cuenta de API.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis, sin cobro por uso. Solo necesitas una computadora con Python, que es gratis. Si el negocio tiene sitio, el hosting y el dominio corren por tu cuenta. El registro en ChatGPT es opcional y no exige plan Enterprise; el costo futuro no está confirmado.
+
+- **📦 Lo que usas:** El ficha.py arma la ficha sin usar internet. El checar_site.py califica el sitio y solo usa internet si le pasas la dirección de una página.
+
+## Qué incluye el kit
+
+Este kit te ayuda a dejar tu negocio fácil de leer para la IA: terminas con la ficha lista y la lista de lo que debes corregir en el sitio. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Generador de la ficha del negocio](ficha.py)**: hace una pregunta a la vez sobre el negocio y arma los textos, el bloque de datos del sitio y una lista de tareas.
+- **[Verificador del sitio](checar_site.py)**: lee una página de tu sitio, la califica de 0 a 100 y enumera lo que está bien y lo que debes corregir.
+- **[Paso a paso del registro (en portugués)](CADASTRO.md)**: explica cómo intentar el registro oficial en ChatGPT, quiénes pueden hacerlo hoy y qué hacer mientras no esté disponible en Brasil.
+- **[Fuentes verificadas (en portugués)](FONTES.md)**: separa lo que OpenAI ha confirmado de lo que todavía no tiene confirmación, con la dirección de cada fuente.
+
+**Lo que viene incluido**
+
+- **[Ejemplo de ficha lista](exemplos/padaria/minha-ficha)**: muestra la ficha completa de una panadería inventada, con textos, bloque de datos y lista de tareas.
+- **[Plantilla de respuestas](exemplos/padaria/respostas.json)**: trae las respuestas de la panadería en un archivo que copias, editas y usas en lugar de las preguntas.
+- **[Sitios de ejemplo](exemplos/sites)**: trae cinco páginas de práctica, desde una bien hecha hasta otras con bloqueos, para que veas cómo cambia la calificación.
+- **[Pruebas automáticas](testes/run.py)**: comprueban, sin usar internet, si el generador de la ficha y el verificador del sitio funcionan como deberían.
+
 ## Instalación
 
 Ten Python 3 instalado (Git es opcional: puedes [descargar el ZIP](https://github.com/inematds/negocio-no-chatgpt/archive/refs/heads/main.zip)). No hay dependencias que instalar. **En Windows, reemplaza `python3` por `py`** en todos los comandos.

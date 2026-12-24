@@ -24,6 +24,30 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/negocio-no
 
 Kit público INEMA, pequeno, em Python 3, só com biblioteca padrão: sem pip, sem conta de API.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, sem cobrança por uso. Você só precisa de um computador com Python, que é grátis. Se o negócio tem site, a hospedagem e o domínio são por sua conta. O cadastro no ChatGPT é opcional e não exige plano Enterprise; o custo futuro não está confirmado.
+
+- **📦 O que você usa:** O ficha.py monta a ficha sem usar internet. O checar_site.py dá a nota ao site e só usa internet se você passar o endereço de uma página.
+
+## O que vem no kit
+
+Este kit serve para deixar o seu negócio fácil de ler para a IA: você sai com a ficha pronta e a lista do que corrigir no site. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Gerador da ficha do negócio](ficha.py)**: faz uma pergunta por vez sobre o negócio e monta os textos, o bloco de dados do site e uma lista de tarefas.
+- **[Checador do site](checar_site.py)**: lê uma página do seu site, dá uma nota de 0 a 100 e lista o que está certo e o que corrigir.
+- **[Passo a passo do cadastro](CADASTRO.md)**: explica como tentar o cadastro oficial no ChatGPT, quem pode hoje e o que fazer enquanto não abre no Brasil.
+- **[Fontes conferidas](FONTES.md)**: separa o que a OpenAI confirmou do que ainda não tem confirmação, com o endereço de cada fonte.
+
+**O que vem junto**
+
+- **[Exemplo de ficha pronta](exemplos/padaria/minha-ficha)**: mostra a ficha completa de uma padaria inventada, com textos, bloco de dados e lista de tarefas.
+- **[Modelo de respostas](exemplos/padaria/respostas.json)**: traz as respostas da padaria num arquivo que você copia, edita e usa no lugar das perguntas.
+- **[Sites de exemplo](exemplos/sites)**: traz cinco páginas de treino, de uma bem feita a outras com bloqueios, para você ver como a nota muda.
+- **[Testes automáticos](testes/run.py)**: confere, sem usar a internet, se o gerador da ficha e o checador do site funcionam como deveriam.
+
 ## Instalação
 
 Tenha Python 3 instalado (Git é opcional: dá para [baixar o ZIP](https://github.com/inematds/negocio-no-chatgpt/archive/refs/heads/main.zip)). Não há dependências para instalar. **No Windows, troque `python3` por `py`** em todos os comandos.

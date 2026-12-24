@@ -24,6 +24,30 @@ Complete guide (landing page + step-by-step instructions): **https://inematds.gi
 
 A free, public INEMA toolkit, built in Python 3 using only the standard library: no pip, no API account.
 
+## How much it costs
+
+The guide and the kit are free, with no usage fees. All you need is a computer with Python, which is free. If your business has a website, hosting and the domain are your responsibility. Registering with ChatGPT is optional and doesn't require an Enterprise plan; future costs have not been confirmed.
+
+- **📦 What you use:** ficha.py builds the profile without using the internet. checar_site.py rates your website and only uses the internet if you give it a page's address.
+
+## What’s in the toolkit
+
+This kit helps you make your business easy for AI to read: you end up with a ready-to-use business profile and a list of fixes for your website. Here’s what you get:
+
+**The main pieces**
+
+- **[Business profile generator](ficha.py)**: asks one question at a time about your business and builds the text, the data block for your website, and a to-do list.
+- **[Website checker](checar_site.py)**: reads a page on your website, gives it a score from 0 to 100, and lists what's right and what to fix.
+- **[Step-by-step registration instructions (in Portuguese)](CADASTRO.md)**: explains how to try the official registration in ChatGPT, who can register today, and what to do while it isn't available in Brazil yet.
+- **[Verified sources (in Portuguese)](FONTES.md)**: separates what OpenAI has confirmed from what is still unconfirmed, with the address of each source.
+
+**What's included**
+
+- **[Sample finished profile](exemplos/padaria/minha-ficha)**: shows the complete profile of a made-up bakery, with text, data block, and to-do list.
+- **[Answer template](exemplos/padaria/respostas.json)**: provides the bakery's answers in a file you can copy, edit, and use in place of the questions.
+- **[Sample websites](exemplos/sites)**: provides five practice pages, from a well-built one to others with blocking issues, so you can see how the score changes.
+- **[Automated tests](testes/run.py)**: check, without using the internet, whether the business profile generator and the website checker work as they should.
+
 ## Installation
 
 Install Python 3 (Git is optional: you can [download the ZIP](https://github.com/inematds/negocio-no-chatgpt/archive/refs/heads/main.zip)). There are no dependencies to install. **On Windows, replace `python3` with `py`** in all commands.

@@ -243,7 +243,7 @@
   body.light .term{background:#111318;color:#e5e7eb}
   nav .brand{white-space:nowrap}
   ul.mut{display:flex;flex-direction:column;gap:8px;padding-left:20px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body><nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">🏪</span> Negocio en ChatGPT</a>
@@ -282,7 +282,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Desde el 10/11/2026, ChatGPT tiene, en fase de prueba, un registro oficial para negocios. Pero en Brasil las tiendas físicas y los restaurantes todavía no pueden registrarse, y aun quienes pueden hacerlo solo aparecen si la IA entiende el negocio. <strong>negocio-no-chatgpt</strong> es un kit gratis para dueños de negocios que quieren que la IA los encuentre: prepara la <strong>ficha del negocio para la IA</strong> (el texto listo y el bloque de datos que se agrega al sitio) y califica tu sitio con una lista de lo que debes corregir. También incluye el paso a paso del registro, solo con lo que OpenAI ha confirmado. Solo necesitas una computadora con Python, un programa gratis que ejecuta los dos archivos del kit (las instrucciones de instalación están en la parte técnica).</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Tu negocio en ChatGPT: qué cambió, quién ya puede registrarse, tu ficha lista, sitio legible para la IA, calificación de tu sitio, paso a paso del registro" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -396,6 +396,43 @@ Isso deixa o site fácil de ler para a IA. Não garante posição: quem escolhe 
     <span>Puntuación + CORREGIR</span>
   </div>
   <p class="sub" style="margin-top:16px">Ponderación de la puntuación: robot de búsqueda permitido 30 · bloque de datos válido 20 · título y descripción 15 · contacto y ciudad en el texto 20 · al menos 150 palabras visibles 10 · llms.txt (opcional) 5. El verificador lee el HTML sin ejecutar programas de la página; no revisa el CSS externo ni si el servidor permite las direcciones de OpenAI.</p>
+</div></section>
+
+<!-- SEM-IA: A ficha e a nota do site são feitas por programas comuns no seu computador, sem IA e sem conta de API. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué necesitas tener</h2>
+<p class="sub">La guía y el kit son gratis, sin cobro por uso. Solo necesitas una computadora con Python, que es gratis. Si el negocio tiene sitio, el hosting y el dominio corren por tu cuenta. El registro en ChatGPT es opcional y no exige plan Enterprise; el costo futuro no está confirmado.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 Lo que usas</h3><p>El ficha.py arma la ficha sin usar internet. El checar_site.py califica el sitio y solo usa internet si le pasas la dirección de una página.</p></div>
+</div>
+<p class="cu-n">Las reglas del registro se verificaron el 13/11/2026 y están en el archivo CADASTRO.md; revisa el sitio oficial antes de registrarte.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a dejar tu negocio fácil de leer para la IA: terminas con la ficha lista y la lista de lo que debes corregir en el sitio. Para eso, recibes todo lo que está en la lista de abajo. Es gratis y viene en una sola carpeta; ejecutas los dos programas en tu computadora, con Python instalado.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Generador de la ficha del negocio</strong><span>hace una pregunta a la vez sobre el negocio y arma los textos, el bloque de datos del sitio y una lista de tareas.</span></div></li>
+<li><div><strong>Verificador del sitio</strong><span>lee una página de tu sitio, la califica de 0 a 100 y enumera lo que está bien y lo que debes corregir.</span></div></li>
+<li><div><strong>Paso a paso del registro (en portugués)</strong><span>explica cómo intentar el registro oficial en ChatGPT, quiénes pueden hacerlo hoy y qué hacer mientras no esté disponible en Brasil.</span></div></li>
+<li><div><strong>Fuentes verificadas (en portugués)</strong><span>separa lo que OpenAI ha confirmado de lo que todavía no tiene confirmación, con la dirección de cada fuente.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Ejemplo de ficha lista</strong><span>muestra la ficha completa de una panadería inventada, con textos, bloque de datos y lista de tareas.</span></div></li>
+<li><div><strong>Plantilla de respuestas</strong><span>trae las respuestas de la panadería en un archivo que copias, editas y usas en lugar de las preguntas.</span></div></li>
+<li><div><strong>Sitios de ejemplo</strong><span>trae cinco páginas de práctica, desde una bien hecha hasta otras con bloqueos, para que veas cómo cambia la calificación.</span></div></li>
+<li><div><strong>Pruebas automáticas</strong><span>comprueban, sin usar internet, si el generador de la ficha y el verificador del sitio funcionan como deberían.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

@@ -243,7 +243,7 @@
   body.light .term{background:#111318;color:#e5e7eb}
   nav .brand{white-space:nowrap}
   ul.mut{display:flex;flex-direction:column;gap:8px;padding-left:20px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body><nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">🏪</span> Business in ChatGPT</a>
@@ -282,7 +282,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In brief</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>As of November 10, 2026, ChatGPT is testing an official business registration feature. But physical stores and restaurants in Brazil still can’t register, and even businesses that can register will only show up if the AI understands what they do. <strong>negocio-no-chatgpt</strong> is a free kit for business owners who want to be found by AI: it builds a <strong>business profile for AI</strong> (ready-to-use text and a data block for your website) and rates your website with a list of fixes. It also includes step-by-step registration instructions based only on what OpenAI has confirmed. All you need is a computer with Python, a free program that runs the kit’s two files (the technical section explains how to install it).</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Your business in ChatGPT: what changed, who can register, your ready-to-use profile, a website AI can read, your website score, step-by-step registration instructions" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -396,6 +396,43 @@ This makes the site easier for AI to read. It doesn’t guarantee a ranking: Cha
     <span>Score + FIX</span>
   </div>
   <p class="sub" style="margin-top:16px">Scoring: search bot allowed 30 · valid data block 20 · title and description 15 · contact info and city in the text 20 · at least 150 visible words 10 · llms.txt (optional) 5. The checker reads the HTML without running page scripts; it doesn’t check external CSS or whether OpenAI’s IP addresses are allowed on the server.</p>
+</div></section>
+
+<!-- SEM-IA: A ficha e a nota do site são feitas por programas comuns no seu computador, sem IA e sem conta de API. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what you need to have</h2>
+<p class="sub">The guide and the kit are free, with no usage fees. All you need is a computer with Python, which is free. If your business has a website, hosting and the domain are your responsibility. Registering with ChatGPT is optional and doesn't require an Enterprise plan; future costs have not been confirmed.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 What you use</h3><p>ficha.py builds the profile without using the internet. checar_site.py rates your website and only uses the internet if you give it a page's address.</p></div>
+</div>
+<p class="cu-n">The registration rules were checked on November 13, 2026, and are in the CADASTRO.md file; check the official website before registering.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you make your business easy for AI to read: you end up with a ready-to-use business profile and a list of fixes for your website. You get everything in the list below. It's free and comes in a single folder; you run the two programs on your own computer, with Python installed.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Business profile generator</strong><span>asks one question at a time about your business and builds the text, the data block for your website, and a to-do list.</span></div></li>
+<li><div><strong>Website checker</strong><span>reads a page on your website, gives it a score from 0 to 100, and lists what's right and what to fix.</span></div></li>
+<li><div><strong>Step-by-step registration instructions (in Portuguese)</strong><span>explains how to try the official registration in ChatGPT, who can register today, and what to do while it isn't available in Brazil yet.</span></div></li>
+<li><div><strong>Verified sources (in Portuguese)</strong><span>separates what OpenAI has confirmed from what is still unconfirmed, with the address of each source.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>Sample finished profile</strong><span>shows the complete profile of a made-up bakery, with text, data block, and to-do list.</span></div></li>
+<li><div><strong>Answer template</strong><span>provides the bakery's answers in a file you can copy, edit, and use in place of the questions.</span></div></li>
+<li><div><strong>Sample websites</strong><span>provides five practice pages, from a well-built one to others with blocking issues, so you can see how the score changes.</span></div></li>
+<li><div><strong>Automated tests</strong><span>check, without using the internet, whether the business profile generator and the website checker work as they should.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
